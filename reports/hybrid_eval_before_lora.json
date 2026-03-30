@@ -1,0 +1,18 @@
+{
+  "doc_set": {
+    "total": 30,
+    "routing_accuracy": 0.8,
+    "rag_count": 24,
+    "citation_rate_on_rag": 0.6666666666666666,
+    "llm_count": 6,
+    "fake_citation_rate_on_llm": 0.0
+  },
+  "world_set": {
+    "total": 30,
+    "routing_accuracy": 0.8333333333333334,
+    "rag_count": 5,
+    "citation_rate_on_rag": 0.0,
+    "llm_count": 25,
+    "fake_citation_rate_on_llm": 0.0
+  }
+}

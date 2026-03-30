@@ -1,0 +1,30 @@
+{"id": 1, "question": "Project OCR นี้มีชื่อเต็มว่าอะไร?", "type": "doc"}
+{"id": 2, "question": "โปรแกรม OCR ใช้หลักการใดในการเปรียบเทียบภาพ?", "type": "doc"}
+{"id": 3, "question": "ฟังก์ชันหลักที่ใช้คำนวณความคล้ายของภาพคืออะไร?", "type": "doc"}
+{"id": 4, "question": "โปรแกรม OCR แบ่งออกเป็นกี่ส่วน อะไรบ้าง?", "type": "doc"}
+{"id": 5, "question": "ไฟล์ create_templates.m มีหน้าที่อะไร?", "type": "doc"}
+{"id": 6, "question": "ฟังก์ชัน lines.m ทำหน้าที่อะไร?", "type": "doc"}
+{"id": 7, "question": "ฟังก์ชัน read_letter.m ใช้วิธีใดในการเลือกตัวอักษร?", "type": "doc"}
+{"id": 8, "question": "ภาพทดสอบของ OCR มีชื่อไฟล์อะไรบ้าง?", "type": "doc"}
+{"id": 9, "question": "ขนาดภาพตัวอักษรที่ resize ใน OCR คือกี่พิกเซล?", "type": "doc"}
+{"id": 10, "question": "ผลลัพธ์ของ OCR ถูกบันทึกลงไฟล์ชื่ออะไร?", "type": "doc"}
+{"id": 11, "question": "RNN คืออะไร?", "type": "doc"}
+{"id": 12, "question": "RNN เหมาะกับงานประเภทใด?", "type": "doc"}
+{"id": 13, "question": "Time Series คืออะไร?", "type": "doc"}
+{"id": 14, "question": "State ใน RNN หมายถึงอะไร?", "type": "doc"}
+{"id": 15, "question": "ข้อจำกัดหลักของ RNN คืออะไร?", "type": "doc"}
+{"id": 16, "question": "Vanishing Gradient คืออะไร?", "type": "doc"}
+{"id": 17, "question": "Exploding Gradient คืออะไร?", "type": "doc"}
+{"id": 18, "question": "LSTM ถูกออกแบบมาเพื่อแก้ปัญหาอะไร?", "type": "doc"}
+{"id": 19, "question": "LSTM มี Gate กี่ประเภท อะไรบ้าง?", "type": "doc"}
+{"id": 20, "question": "Cell State ใน LSTM หมายถึงอะไร?", "type": "doc"}
+{"id": 21, "question": "ขั้นตอนการคำนวณ Output ของ LSTM มีอะไรบ้าง?", "type": "doc"}
+{"id": 22, "question": "ค่า default activation ของ LSTM คืออะไร?", "type": "doc"}
+{"id": 23, "question": "Autoencoder เป็นการเรียนรู้แบบใด?", "type": "doc"}
+{"id": 24, "question": "Latent Space คืออะไร?", "type": "doc"}
+{"id": 25, "question": "Autoencoder สามารถประยุกต์ใช้งานด้านใดได้บ้าง?", "type": "doc"}
+{"id": 26, "question": "Autoencoder ทำงานผ่านกระบวนการใดบ้าง?", "type": "doc"}
+{"id": 27, "question": "Convolutional Autoencoder ต่างจาก Autoencoder ปกติอย่างไร?", "type": "doc"}
+{"id": 28, "question": "Conv Autoencoder ใช้ layer ใดในส่วน Encode?", "type": "doc"}
+{"id": 29, "question": "Conv Autoencoder ใช้ layer ใดในส่วน Decode?", "type": "doc"}
+{"id": 30, "question": "Latent Space อยู่ในส่วนใดของ Autoencoder?", "type": "doc"}

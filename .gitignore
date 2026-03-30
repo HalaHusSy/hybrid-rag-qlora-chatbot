@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Env
+.env
+
+# Data (optional)
+data/docs/
+*.pdf
+
+# Index
+indexes/
+
+# Outputs
+outputs/
+
+# Models
+Qwen-3B/
+*.bin
+*.pt
+*.safetensors
